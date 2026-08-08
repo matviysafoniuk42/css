@@ -1,0 +1,48 @@
+.main-text {
+    color: red;
+}
+
+#text-in-i {
+    color: blue;
+}
+
+#text-in-b {
+    color: yellow;
+}
+
+div p b, div b {
+    color: green;
+}
+
+.main_link {
+    color: purple;
+    text-decoration: none;
+}
+
+.main_link:hover {
+    color: orange;
+    text-decoration: underline;
+    text-decoration-color: blue;
+    cursor: pointer;
+}
+
+.main_link:active {
+    color: red;
+    text-decoration: line-through;
+    text-decoration-color: green;
+}
+
+.main_link:visited {
+    color: gray;
+    text-decoration: line-through;
+}
+
+input:focus {
+    background-color: lightblue;
+    border: 2px solid blue;
+    outline: none;
+}
+
+p.text:not(:empty) {
+    color: red;
+}
